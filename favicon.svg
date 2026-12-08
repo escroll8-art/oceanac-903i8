@@ -1,8 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect width="64" height="64" rx="14" fill="#03101c"/>
-  <g fill="none" stroke="#3ce8c8" stroke-width="4.4" stroke-linecap="round">
-    <path d="M6 38c7 0 7-7 14-7s7 7 14 7 7-7 14-7 7 7 14 7" transform="translate(-4 0) scale(.94)"/>
-    <path d="M6 48c7 0 7-7 14-7s7 7 14 7 7-7 14-7 7 7 14 7" opacity=".45" transform="translate(-4 0) scale(.94)"/>
-  </g>
-  <circle cx="32" cy="20" r="5.4" fill="#3ce8c8"/>
+  <rect width="64" height="64" rx="14" fill="#0a0a0a"/>
+  <text x="32" y="43" text-anchor="middle"
+        font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace"
+        font-size="30" font-weight="700" fill="#f2f2f2" letter-spacing="-2">*&gt;</text>
 </svg>

@@ -1,65 +1,43 @@
-# Oceanac
+# PIN Error — static page
 
-A static landing page for **Oceanac** — calm water for teams that ship.
-Plain HTML, CSS and JavaScript. No build step, no dependencies, no framework.
+A single, minimal dark error screen. Plain HTML/CSS/JS. No build step.
 
 ## Live site
 
-Once GitHub Pages is on, the site lives at:
-
-```
-https://<your-github-username>.github.io/oceanac-903i8/
-```
+`https://<username>.github.io/oceanac-903i8/`
 
 ## Files
 
 | File | Purpose |
 | --- | --- |
-| `index.html` | Landing page |
-| `styles.css` | All styling, responsive, reduced-motion safe |
-| `script.js` | Nav, scroll reveals, pricing toggle, demo form |
-| `favicon.svg` | Tab icon |
-| `404.html` | Custom not-found page |
-| `.nojekyll` | Skip Jekyll processing on Pages |
+| `index.html` | The PIN Error screen |
+| `styles.css` | All styling |
+| `script.js` | Toast dismiss + Download hook |
+| `favicon.svg` | `*>` tab icon |
+| `404.html` | Same screen for missing routes |
+| `.nojekyll` | Skip Jekyll on GitHub Pages |
 
-## Run locally
+## Wire the Download button
 
-Just open `index.html` in a browser. Or serve it:
+In `script.js`:
 
-```bash
-python -m http.server 8080
-# http://localhost:8080
+```js
+const DOWNLOAD_URL = "/your-file.zip";
 ```
 
-## Deploy to GitHub Pages (free)
+Empty means the button re-raises the "PIN not found" toast.
 
-1. Create a **public** repo named `oceanac-903i8`.
-2. Push this folder to it:
+## Deploy
+
+1. Create a public repo named `oceanac-903i8`.
+2. Push:
 
 ```bash
-git init
+git init -b main
 git add .
-git commit -m "Oceanac landing page"
-git branch -M main
+git commit -m "PIN Error page"
 git remote add origin https://github.com/<username>/oceanac-903i8.git
 git push -u origin main
 ```
 
-3. Repo → **Settings** → **Pages** → Source: **Deploy from a branch** →
-   Branch: `main`, folder: `/` → **Save**.
-4. Wait ~60 seconds. Site is live at
-   `https://<username>.github.io/oceanac-903i8/`.
-
-## Customize
-
-- Brand, copy and sections: `index.html`
-- Colors, type, spacing: the `:root` block at the top of `styles.css`
-- Email capture: `script.js` → `form.addEventListener("submit", ...)`
-  currently a demo. Point it at a Formspree / your own endpoint.
-- Links in the footer and nav are placeholders (`#`) — swap them in.
-
-## Notes
-
-- Google Fonts is the only external request.
-- All animation respects `prefers-reduced-motion`.
-- No analytics, no cookies, no trackers.
+3. Settings → Pages → Deploy from a branch → `main` / root → Save.
