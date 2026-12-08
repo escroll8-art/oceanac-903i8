@@ -1,0 +1,95 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&display=swap" rel="stylesheet" />
+<style>
+  *{ box-sizing:border-box; margin:0; padding:0; }
+  html,body{ background:#000; }
+  .og{
+    position:relative;
+    width:1200px;
+    height:630px;
+    overflow:hidden;
+    background:#04070c;
+    font-family:"Inter", ui-sans-serif, system-ui, sans-serif;
+  }
+  .base{
+    position:absolute; inset:0;
+    background:
+      radial-gradient(70% 90% at 28% -12%, rgba(20,92,150,.85) 0%, rgba(8,42,72,.5) 38%, rgba(3,12,22,0) 70%),
+      radial-gradient(50% 60% at 62% 18%, rgba(14,58,96,.35) 0%, rgba(3,10,18,0) 75%),
+      linear-gradient(180deg, #061019 0%, #03070c 55%, #010306 100%);
+  }
+  .band{
+    position:absolute;
+    top:-260px; left:-180px;
+    width:1500px; height:760px;
+    background:linear-gradient(102deg, rgba(90,170,225,0) 8%, rgba(90,170,225,.13) 32%, rgba(120,190,235,.05) 48%, rgba(0,0,0,0) 66%);
+    transform:rotate(-17deg);
+    filter:blur(2px);
+  }
+  .shadow{
+    position:absolute;
+    top:180px; left:-120px;
+    width:900px; height:420px;
+    background:radial-gradient(ellipse at center, rgba(0,0,0,.55), rgba(0,0,0,0) 70%);
+    transform:rotate(-18deg);
+  }
+  .vignette{
+    position:absolute; inset:0;
+    background:radial-gradient(115% 105% at 50% 42%, rgba(0,0,0,0) 42%, rgba(0,0,0,.62) 100%);
+  }
+  .grain{
+    position:absolute; inset:0; opacity:.14; mix-blend-mode:overlay;
+    background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='120' height='120'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.9' numOctaves='3'/%3E%3C/filter%3E%3Crect width='120' height='120' filter='url(%23n)' opacity='.4'/%3E%3C/svg%3E");
+  }
+  .center{
+    position:absolute; inset:0;
+    display:flex; align-items:center; justify-content:center;
+    gap:14px;
+    transform:translateY(-12px);
+  }
+  .mark{
+    font-family:ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+    font-size:34px;
+    font-weight:700;
+    letter-spacing:-2px;
+    color:#e9f1f7;
+    transform:translateY(-1px);
+  }
+  .word{
+    font-size:38px;
+    font-weight:400;
+    letter-spacing:-.6px;
+    color:#eef4f9;
+  }
+  .tag{
+    position:absolute;
+    left:90px;
+    bottom:48px;
+    font-size:27px;
+    line-height:1.06;
+    font-weight:400;
+    letter-spacing:-.3px;
+    color:#d3dde5;
+  }
+</style>
+</head>
+<body>
+  <div class="og">
+    <div class="base"></div>
+    <div class="band"></div>
+    <div class="shadow"></div>
+    <div class="vignette"></div>
+    <div class="grain"></div>
+    <div class="center">
+      <span class="mark">(*&gt;</span>
+      <span class="word">ocean</span>
+    </div>
+    <div class="tag">Think.<br />Scan.<br />Find.</div>
+  </div>
+</body>
+</html>
