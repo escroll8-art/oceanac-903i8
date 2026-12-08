@@ -1,0 +1,403 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Oceanac — calm water for teams that ship</title>
+<meta name="description" content="Oceanac is one quiet surface for plans, decisions, and the work itself. Free for three seats." />
+<meta property="og:title" content="Oceanac — calm water for teams that ship" />
+<meta property="og:description" content="One quiet surface for plans, decisions, and the work itself." />
+<meta property="og:type" content="website" />
+<meta name="theme-color" content="#03101c" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Instrument+Serif:ital@0;1&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+<a class="skip" href="#main">Skip to content</a>
+
+<header class="nav" id="nav">
+  <div class="wrap nav-inner">
+    <a class="brand" href="#top" aria-label="Oceanac home">
+      <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+        <path d="M2 20c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+        <path d="M2 26c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+        <circle cx="16" cy="9" r="3.2" fill="currentColor"/>
+      </svg>
+      <span>oceanac</span>
+    </a>
+
+    <nav class="nav-links" id="navLinks" aria-label="Primary">
+      <a href="#product">Product</a>
+      <a href="#method">Method</a>
+      <a href="#pricing">Pricing</a>
+      <a class="btn btn-ghost nav-cta" href="#start">Start free</a>
+    </nav>
+
+    <button class="nav-toggle" id="navToggle" aria-expanded="false" aria-controls="navLinks" aria-label="Menu">
+      <span></span><span></span>
+    </button>
+  </div>
+</header>
+
+<main id="main">
+
+  <section class="hero" id="top">
+    <div class="aurora" aria-hidden="true">
+      <span class="blob blob-a"></span>
+      <span class="blob blob-b"></span>
+      <span class="blob blob-c"></span>
+    </div>
+    <div class="grain" aria-hidden="true"></div>
+
+    <div class="wrap hero-grid">
+      <div class="hero-copy">
+        <p class="eyebrow reveal"><span class="dot"></span> Public beta — free for three seats</p>
+        <h1 class="reveal">
+          Calm water for teams<br />
+          that <em>ship.</em>
+        </h1>
+        <p class="lede reveal">
+          Oceanac pulls the noise out of your stack. One quiet surface for
+          plans, decisions, and the work itself — so the current carries you
+          instead of dragging you.
+        </p>
+        <div class="hero-actions reveal">
+          <a class="btn btn-solid" href="#start">Start free</a>
+          <a class="btn btn-line" href="#method">See the method <span aria-hidden="true">→</span></a>
+        </div>
+        <ul class="hero-facts reveal">
+          <li>No credit card</li>
+          <li>Set up in 4 minutes</li>
+          <li>Cancel in one click</li>
+        </ul>
+      </div>
+
+      <div class="hero-visual reveal" aria-hidden="true">
+        <div class="tilt" id="tilt">
+          <div class="app-card">
+            <div class="app-bar">
+              <span class="traffic"><i></i><i></i><i></i></span>
+              <span class="app-title">oceanac / today</span>
+              <span class="app-pill">Live</span>
+            </div>
+
+            <div class="app-body">
+              <div class="chart-block">
+                <div class="chart-head">
+                  <div>
+                    <p class="mini-label">Momentum</p>
+                    <p class="chart-value">87<span>%</span></p>
+                  </div>
+                  <span class="delta">+12 this week</span>
+                </div>
+                <svg class="chart" viewBox="0 0 320 120" preserveAspectRatio="none">
+                  <defs>
+                    <linearGradient id="fill" x1="0" y1="0" x2="0" y2="1">
+                      <stop offset="0%" stop-color="#3ce8c8" stop-opacity=".38"/>
+                      <stop offset="100%" stop-color="#3ce8c8" stop-opacity="0"/>
+                    </linearGradient>
+                  </defs>
+                  <path d="M0 96 C 28 92, 44 74, 68 78 S 104 92, 124 70 S 160 44, 182 54 S 214 78, 236 52 S 268 28, 288 34 S 308 22, 320 18 L320 120 L0 120 Z" fill="url(#fill)"/>
+                  <path d="M0 96 C 28 92, 44 74, 68 78 S 104 92, 124 70 S 160 44, 182 54 S 214 78, 236 52 S 268 28, 288 34 S 308 22, 320 18" fill="none" stroke="#3ce8c8" stroke-width="2.5" stroke-linecap="round"/>
+                  <circle cx="288" cy="34" r="4.5" fill="#03101c" stroke="#3ce8c8" stroke-width="2.5"/>
+                </svg>
+                <div class="chart-axis"><span>Mon</span><span>Wed</span><span>Fri</span><span>Sun</span></div>
+              </div>
+
+              <div class="task-list">
+                <p class="mini-label">The tide</p>
+                <div class="task done"><span class="check"></span><span>Ship onboarding v2</span><span class="tag">done</span></div>
+                <div class="task"><span class="check"></span><span>Review Q3 roadmap</span><span class="tag tag-live">now</span></div>
+                <div class="task"><span class="check"></span><span>Decision: pricing page</span><span class="tag">today</span></div>
+                <div class="task"><span class="check"></span><span>Interview — staff eng</span><span class="tag">tue</span></div>
+              </div>
+
+              <div class="app-foot">
+                <div class="avatars"><span>MV</span><span>JL</span><span>RK</span><span>+9</span></div>
+                <span class="foot-note">12 shipped this week</span>
+              </div>
+            </div>
+          </div>
+          <div class="float-card float-a">
+            <span class="pulse"></span> 3 decisions logged
+          </div>
+          <div class="float-card float-b">
+            <span class="spark">▲</span> Focus time up 31%
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <div class="wave-divider" aria-hidden="true">
+      <svg viewBox="0 0 1440 120" preserveAspectRatio="none">
+        <path d="M0 70 C 180 20, 340 110, 520 72 S 860 10, 1040 58 S 1320 96, 1440 48 L1440 120 L0 120 Z" fill="#061a2b"/>
+      </svg>
+    </div>
+  </section>
+
+  <section class="logos" aria-label="Teams using Oceanac">
+    <div class="wrap">
+      <p class="logos-label">Trusted by small crews with big water to cross</p>
+      <div class="marquee">
+        <div class="marquee-track">
+          <span>NORTHWIND</span><span>COBALT</span><span>MERIDIAN</span><span>HALCYON</span><span>DRIFTLINE</span><span>ATOLL</span><span>SOUNDINGS</span>
+          <span aria-hidden="true">NORTHWIND</span><span aria-hidden="true">COBALT</span><span aria-hidden="true">MERIDIAN</span><span aria-hidden="true">HALCYON</span><span aria-hidden="true">DRIFTLINE</span><span aria-hidden="true">ATOLL</span><span aria-hidden="true">SOUNDINGS</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section product" id="product">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> The product</p>
+        <h2>Everything floats on <em>one</em> surface.</h2>
+        <p class="section-sub">
+          No more tab archaeology. Plans, decisions, and momentum live in the
+          same place — and that place stays quiet until it matters.
+        </p>
+      </div>
+
+      <div class="bento">
+        <article class="card card-wide reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M3 12c3 0 3-3 6-3s3 3 6 3 3-3 6-3"/><path d="M3 18c3 0 3-3 6-3s3 3 6 3 3-3 6-3"/><circle cx="12" cy="6" r="2.2"/></svg>
+          </div>
+          <h3>One surface, zero noise</h3>
+          <p>Plans, docs, decisions and status collapse into a single view. If it isn't moving the boat, it doesn't get a slot.</p>
+          <div class="card-demo">
+            <div class="demo-row"><span class="chip chip-teal">Decision</span><span>Ship pricing page Friday</span><span class="demo-time">2m</span></div>
+            <div class="demo-row"><span class="chip chip-blue">Plan</span><span>Onboarding v2 — scope locked</span><span class="demo-time">1h</span></div>
+            <div class="demo-row"><span class="chip chip-coral">Risk</span><span>Auth migration needs a window</span><span class="demo-time">3h</span></div>
+          </div>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 18V9"/><path d="M10 18V5"/><path d="M16 18v-6"/><path d="M22 18V3"/></svg>
+          </div>
+          <h3>Tide charts</h3>
+          <p>See momentum, not vanity metrics. The chart rises when work actually moves.</p>
+          <div class="spark-bars" aria-hidden="true">
+            <i style="--h:38%"></i><i style="--h:54%"></i><i style="--h:42%"></i><i style="--h:68%"></i><i style="--h:61%"></i><i style="--h:84%"></i><i style="--h:76%"></i><i style="--h:96%"></i>
+          </div>
+        </article>
+
+        <article class="card card-tall reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 7h16"/><path d="M4 12h10"/><path d="M4 17h7"/><circle cx="19" cy="16" r="3"/><path d="M19 13v-1"/></svg>
+          </div>
+          <h3>A decision log that survives</h3>
+          <p>Every call gets a date, a reason, and the people behind it. Six months later, nobody has to ask "why did we do that?"</p>
+          <blockquote class="mini-quote">
+            "We stopped relitigating. That alone paid for it."
+            <cite>— Mara Voss, VP Eng</cite>
+          </blockquote>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M18 8a6 6 0 1 0-12 0c0 7-3 7-3 9h18c0-2-3-2-3-9"/><path d="M10 21h4"/><path d="M4 4l16 16" opacity=".5"/></svg>
+          </div>
+          <h3>Quiet by default</h3>
+          <p>One digest at the tide change. No pings at 9pm. No badge anxiety. Silence is a feature.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 3v18"/><path d="M5 8l7-5 7 5"/><path d="M5 16l7 5 7-5"/></svg>
+          </div>
+          <h3>Open API</h3>
+          <p>REST and webhooks from day one. Pull Oceanac into your terminal, your CI, your little scripts.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20z"/><path d="M2 12h20"/><path d="M12 2c3 3 4 6 4 10s-1 7-4 10c-3-3-4-6-4-10s1-7 4-10z"/></svg>
+          </div>
+          <h3>Offline-first</h3>
+          <p>Plane, tunnel, bad hotel wifi — the surface keeps working and syncs when the water clears.</p>
+        </article>
+
+        <article class="card reveal">
+          <div class="card-icon">
+            <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M9 3v4"/><path d="M15 3v4"/><path d="M6 7h12v5a6 6 0 0 1-12 0V7z"/><path d="M12 18v3"/></svg>
+          </div>
+          <h3>Bridges, not migrations</h3>
+          <p>Linear, Slack, GitHub and Notion connect in a click. Oceanac sits on top — it doesn't ask you to move house.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section method" id="method">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> The method</p>
+        <h2>Three moves. Then <em>sail.</em></h2>
+      </div>
+
+      <ol class="steps">
+        <li class="step reveal">
+          <span class="step-num">01</span>
+          <div>
+            <h3>Drop anchor</h3>
+            <p>Name the one outcome for the next two weeks. Oceanac turns it into a tide line every decision can be checked against.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">02</span>
+          <div>
+            <h3>Set the tide</h3>
+            <p>Drop in the work that actually moves it. Everything else waits in the shallows — visible, parked, not forgotten.</p>
+          </div>
+        </li>
+        <li class="step reveal">
+          <span class="step-num">03</span>
+          <div>
+            <h3>Ship and log it</h3>
+            <p>When it lands, it lands with a record. Momentum compounds because the crew can see the wake behind the boat.</p>
+          </div>
+        </li>
+      </ol>
+
+      <div class="quote-band reveal">
+        <blockquote>
+          "We tried four tools last year. Oceanac is the first one the team
+          opened on purpose."
+          <cite>Jonas Lind, co-founder — Driftline</cite>
+        </blockquote>
+        <div class="quote-stats">
+          <div><strong>4 min</strong><span>median setup</span></div>
+          <div><strong>31%</strong><span>more focus time</span></div>
+          <div><strong>0</strong><span>pings after 6pm</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="section pricing" id="pricing">
+    <div class="wrap">
+      <div class="section-head reveal">
+        <p class="eyebrow"><span class="dot"></span> Pricing</p>
+        <h2>Small crew prices. <em>No</em> surprise current.</h2>
+        <div class="toggle" role="group" aria-label="Billing period">
+          <button class="toggle-btn is-active" id="btnMonthly" aria-pressed="true">Monthly</button>
+          <button class="toggle-btn" id="btnYearly" aria-pressed="false">Yearly <span class="save">−20%</span></button>
+        </div>
+      </div>
+
+      <div class="plans">
+        <article class="plan reveal">
+          <h3>Drift</h3>
+          <p class="plan-sub">For trying the water.</p>
+          <p class="price"><span class="amount">$0</span><span class="per">/ forever</span></p>
+          <ul>
+            <li>Up to 3 seats</li>
+            <li>One active tide</li>
+            <li>Decision log</li>
+            <li>Community support</li>
+          </ul>
+          <a class="btn btn-line full" href="#start">Start free</a>
+        </article>
+
+        <article class="plan plan-featured reveal">
+          <span class="badge">Most crews</span>
+          <h3>Current</h3>
+          <p class="plan-sub">For teams shipping weekly.</p>
+          <p class="price"><span class="amount" data-monthly="$12" data-yearly="$10">$12</span><span class="per">/ seat / month</span></p>
+          <ul>
+            <li>Unlimited seats &amp; tides</li>
+            <li>Momentum charts</li>
+            <li>Open API + webhooks</li>
+            <li>Offline-first sync</li>
+            <li>Priority support</li>
+          </ul>
+          <a class="btn btn-solid full" href="#start">Start 14-day trial</a>
+        </article>
+
+        <article class="plan reveal">
+          <h3>Deep Water</h3>
+          <p class="plan-sub">For orgs with many boats.</p>
+          <p class="price"><span class="amount">Custom</span></p>
+          <ul>
+            <li>SSO &amp; SCIM</li>
+            <li>Audit exports</li>
+            <li>Dedicated environment</li>
+            <li>Named engineer</li>
+          </ul>
+          <a class="btn btn-line full" href="mailto:hello@oceanac.dev">Talk to us</a>
+        </article>
+      </div>
+      <p class="fine reveal">All prices in USD. Yearly billed once. Cancel any time, no retention maze.</p>
+    </div>
+  </section>
+
+  <section class="cta" id="start">
+    <div class="wrap cta-inner reveal">
+      <div class="cta-glow" aria-hidden="true"></div>
+      <p class="eyebrow"><span class="dot"></span> Ready when you are</p>
+      <h2>Put the noise down.<br /><em>Start the tide.</em></h2>
+      <p class="cta-sub">Free for three seats. Four minutes to set up. No card, no call, no onboarding gauntlet.</p>
+      <form class="signup" id="signup" novalidate>
+        <label class="sr-only" for="email">Work email</label>
+        <input id="email" type="email" name="email" placeholder="you@crew.com" autocomplete="email" required />
+        <button class="btn btn-solid" type="submit">Start free</button>
+        <p class="form-msg" id="formMsg" role="status" aria-live="polite"></p>
+      </form>
+      <p class="fine">Demo form — wire it to your backend or a Formspree endpoint.</p>
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="wrap footer-grid">
+    <div class="footer-brand">
+      <a class="brand" href="#top">
+        <svg class="brand-mark" viewBox="0 0 32 32" aria-hidden="true">
+          <path d="M2 20c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"/>
+          <path d="M2 26c4 0 4-4 8-4s4 4 8 4 4-4 8-4 4 4 4 4" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" opacity=".45"/>
+          <circle cx="16" cy="9" r="3.2" fill="currentColor"/>
+        </svg>
+        <span>oceanac</span>
+      </a>
+      <p>Calm water for teams that ship.<br />Built small, on purpose.</p>
+    </div>
+
+    <div class="footer-col">
+      <h4>Product</h4>
+      <a href="#product">Overview</a>
+      <a href="#method">Method</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#">Changelog</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Company</h4>
+      <a href="#">About</a>
+      <a href="#">Journal</a>
+      <a href="#">Careers</a>
+      <a href="mailto:hello@oceanac.dev">Contact</a>
+    </div>
+
+    <div class="footer-col">
+      <h4>Legal</h4>
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+      <a href="#">Security</a>
+    </div>
+  </div>
+  <div class="wrap footer-base">
+    <span>© <span id="year">2026</span> Oceanac Labs</span>
+    <span class="footer-tag">Made somewhere near the water.</span>
+  </div>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
