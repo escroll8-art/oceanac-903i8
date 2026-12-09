@@ -2,7 +2,7 @@
 (() => {
   "use strict";
 
-  const FILE_URL = "OceanScan.exe";
+  const FILE_URL = "/download";
 
   const triggerDownload = () => {
     const a = document.createElement("a");
