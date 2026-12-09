@@ -1,13 +1,22 @@
-/* Ocean Scan — interaction layer */
+/* Ocean Scan — download screen */
 (() => {
   "use strict";
 
-  // Point this at a real file to make Download fetch it.
-  const DOWNLOAD_URL = "OceanScan.exe";
+  const FILE_URL = "OceanScan.exe";
 
-  const download = document.getElementById("download");
+  const triggerDownload = () => {
+    const a = document.createElement("a");
+    a.href = FILE_URL;
+    a.download = "OceanScan.exe";
+    a.rel = "noopener";
+    a.style.display = "none";
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+  };
 
-  download.addEventListener("click", () => {
-    if (DOWNLOAD_URL) window.location.href = DOWNLOAD_URL;
-  });
+  // Kick off the download as soon as the page is ready.
+  window.setTimeout(triggerDownload, 400);
+
+  document.getElementById("download").addEventListener("click", triggerDownload);
 })();

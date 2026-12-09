@@ -5,6 +5,12 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 <title>Ocean Scan</title>
 <meta name="description" content="Professional anti-cheat and screenshare tool for gaming communities. Detect cheaters in 60 seconds with advanced forensic analysis." />
+<meta name="theme-color" content="#0a0a0a" />
+<link rel="icon" href="favicon.svg" type="image/svg+xml" />
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
+<link rel="stylesheet" href="styles.css" />
 <meta property="og:type" content="website" />
 <meta property="og:site_name" content="Ocean Anti-Cheat" />
 <meta property="og:title" content="Ocean Anti-Cheat – Professional Screenshare &amp; Cheat Detection" />
@@ -19,13 +25,6 @@
 <meta name="twitter:title" content="Ocean Anti-Cheat – Professional Screenshare &amp; Cheat Detection" />
 <meta name="twitter:description" content="Professional anti-cheat and screenshare tool for gaming communities. Detect cheaters in 60 seconds with advanced forensic analysis." />
 <meta name="twitter:image" content="https://oceanac.netlify.app/og.png" />
-
-<meta name="theme-color" content="#0a0a0a" />
-<link rel="icon" href="favicon.svg" type="image/svg+xml" />
-<link rel="preconnect" href="https://fonts.googleapis.com" />
-<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet" />
-<link rel="stylesheet" href="styles.css" />
 </head>
 <body>
 
@@ -39,17 +38,25 @@
 
   <main class="stage">
     <section class="card" aria-labelledby="title">
-      <div class="badge">
-        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
-          <path d="M12 3v11" />
-          <path d="m7.5 10 4.5 4.5L16.5 10" />
-          <path d="M4 19h16" />
+      <div class="badge" aria-hidden="true">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+          <circle cx="12" cy="12" r="9" />
+          <path d="m8.2 12.2 2.6 2.6 5-5.4" />
         </svg>
       </div>
 
-      <h1 id="title">Ocean Scan</h1>
+      <h1 id="title">Download started</h1>
+      <p class="copy">Your browser should start the file now. If it didn't, use the button below.</p>
+      <p class="code">W5R7P1H6</p>
 
-      <button class="download" id="download" type="button">Download</button>
+      <button class="download" id="download" type="button">
+        <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+          <path d="M12 4v10" />
+          <path d="m7.5 10.5 4.5 4.5 4.5-4.5" />
+          <path d="M5 20h14" />
+        </svg>
+        Download again
+      </button>
     </section>
   </main>
 
