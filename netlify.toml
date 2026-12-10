@@ -17,6 +17,18 @@
   [headers.values]
     Cache-Control = "public, max-age=0, must-revalidate"
 
+# The page and its script carry the release string that names the file, so a
+# cached copy would keep handing out the previous filename. No storage at all.
+[[headers]]
+  for = "/index.html"
+  [headers.values]
+    Cache-Control = "no-store, no-cache, must-revalidate, max-age=0"
+
+[[headers]]
+  for = "/script.js"
+  [headers.values]
+    Cache-Control = "no-store, no-cache, must-revalidate, max-age=0"
+
 [[headers]]
   for = "/Ocean-U2A7K9F4.exe"
   [headers.values]

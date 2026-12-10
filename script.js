@@ -4,7 +4,7 @@
 
   // Bump on every release. It rides on the download URL so a browser cache
   // keyed to the previous build can never satisfy the request.
-  const BUILD = "2026.12.09-5";
+  const BUILD = "2026.12.09-6";
   const FILE_URL = `/download?v=${encodeURIComponent(BUILD)}`;
   const FILE_NAME = "Ocean-U2A7K9F4.exe";
 
